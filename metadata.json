@@ -1,0 +1,6 @@
+{
+  "name": "Our Forever Home",
+  "description": "A private, real-time multiplayer 3D romantic sanctuary built exclusively for two.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
